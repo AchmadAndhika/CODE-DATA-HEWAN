@@ -1,0 +1,193 @@
+/* Palet Warna:
+   - Primer (Biru-Hijau Tua): #004d40
+   - Sekunder (Hijau Muda): #4db6ac
+   - Background (Putih Gading): #f4f4f2
+   - Accent (Jingga lembut): #ffab40
+*/
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f2; /* Putih Gading */
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: #004d40; /* Biru-Hijau Tua */
+    border-bottom: 3px solid #ffab40; /* Garis bawah jingga */
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* --- Container untuk Form (tambah.php, edit.php) --- */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Notifikasi (di index.php) --- */
+div[style*="background:#c8e6c9"] {
+    background-color: #e8f5e9 !important; /* Hijau muda cerah */
+    border-left-color: #2e7d32 !important; /* Hijau tua */
+    color: #2e7d32;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: 500;
+    margin-bottom: 20px !important;
+}
+
+/* --- Styling Form Elements (untuk tambah.php dan edit.php) --- */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #004d40;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Agar padding tidak menambah lebar */
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #ffab40; /* Fokus jingga */
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 171, 64, 0.5);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* --- Styling Tombol/Links (Aksi) --- */
+a {
+    text-decoration: none;
+    color: #004d40;
+    transition: color 0.3s, opacity 0.3s;
+}
+
+a:hover {
+    color: #4db6ac;
+    text-decoration: underline;
+}
+
+button[type="submit"],
+.btn-submit {
+    background-color: #004d40; /* Biru-Hijau Tua */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-right: 10px;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+button[type="submit"]:hover,
+.btn-submit:hover {
+    background-color: #4db6ac; /* Hijau Muda */
+    transform: translateY(-2px);
+}
+
+.btn-delete {
+    background-color: #ef5350; /* Merah untuk kembali/hapus */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.btn-delete:hover {
+    background-color: #e57373;
+}
+
+/* Khusus untuk tombol Kembali di index.php (saat dipanggil sebagai link biasa) */
+a[href="index.php"] {
+    margin-left: 10px;
+    font-weight: 500;
+}
+
+
+/* --- Styling Tabel (di index.php) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Penting untuk border-radius */
+}
+
+/* Styling border di index.php */
+table, th, td {
+    border: none !important; /* Menghilangkan border 1px bawaan */
+}
+
+th {
+    background-color: #004d40; /* Header Biru-Hijau Tua */
+    color: white;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 700;
+}
+
+td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #e0e0e0; /* Garis tipis antar baris */
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Selang-seling baris */
+}
+
+tr:hover {
+    background-color: #e0f2f1; /* Hover Hijau Muda */
+}
+
+/* Styling kolom aksi */
+td:last-child {
+    white-space: nowrap; /* Mencegah tautan Edit | Hapus terpisah */
+}
+
+td a {
+    font-weight: 500;
+    padding: 5px;
+    border-radius: 4px;
+}
+
+td a[href*="edit.php"] {
+    color: #00796b;
+}
+td a[href*="edit.php"]:hover {
+    color: #4db6ac;
+}
+
+td a[href*="delete.php"] {
+    color: #d32f2f;
+}
+td a[href*="delete.php"]:hover {
+    color: #ef5350;
+}
